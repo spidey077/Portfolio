@@ -2,9 +2,6 @@
 
 A modern personal portfolio website built using **Bootstrap 5**, showcasing my skills, projects, and contact information.
 
-🔗 **Live Site:** [imdadullah.vercel.app](https://imdadullah.vercel.app/)
-
----
 
 ## 📌 Overview
 
